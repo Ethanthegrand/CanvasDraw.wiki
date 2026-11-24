@@ -54,7 +54,6 @@ Canvas:DrawLine(
 ### Simple Drawing Program
 ```lua
 local Players = game:GetService("Players")
-local AssetService = game:GetService("AssetService")
 local LocalPlr = Players.LocalPlayer
 
 local Gui = script.Parent
