@@ -8,13 +8,6 @@ CanvasDraw.new(
 ```
 * Constructs and returns a canvas object.
 
-* The parent can be the following: 
-  * GuiObject *(such as a Frame)*
-  * MeshPart
-  * Decal
-  * Texture
-  * SurfaceAppearance
-  * nil *(none)*
 * **NOTE:** This function may fail to create and return a canvas object [EditableImage](https://create.roblox.com/docs/reference/engine/classes/EditableImage) memory budget is exceeded
 
 # Parameters
