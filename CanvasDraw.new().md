@@ -28,8 +28,7 @@ CanvasDraw.new(
 Defaults to `Vector2.new(100, 100)`
 
 ### CanvasColour: `Color3`?
-* How large the canvas resolution will be in pixels.\
-**1024x1024 max (2048x2048 for plugins)**\
+* The default canvas colour.\
 Defaults to the parented frame's background colour *(or white)*
 
 ### Blur: `boolean`?
