@@ -50,7 +50,7 @@ Canvas:DrawTriangle(
 
 # Code Samples
 
-## Simple Spinning 3D Cube
+### Simple Spinning 3D Cube
 ```lua
 local RunService = game:GetService("RunService")
 
