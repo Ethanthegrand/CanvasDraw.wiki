@@ -2,7 +2,7 @@ The full detailed CanvasDraw API overview and documentation.
 Click on any of the functions, properties or methods to view them in more depth
 
 ## Table of Contents:
-### [CanvasDraw](https://github.com/Ethanthegrand/CanvasDraw/wiki/API-Reference-and-Documentation/#canvasdraw)
+### [CanvasDraw-1](https://github.com/Ethanthegrand/CanvasDraw/wiki/API-Reference-and-Documentation/#canvasdraw)
 * [Functions](https://github.com/Ethanthegrand/CanvasDraw/wiki/API-Reference-and-Documentation/#functions)
 * [Properties](https://github.com/Ethanthegrand/CanvasDraw/wiki/API-Reference-and-Documentation/#properties)
 
