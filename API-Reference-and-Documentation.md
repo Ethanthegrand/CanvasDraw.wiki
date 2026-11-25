@@ -90,7 +90,7 @@
 
 * [**ImageBuffer** : buffer](https://github.com/Ethanthegrand/CanvasDraw/wiki/ImageData.ImageBuffer)
 
-* [**ImageResolution** : number](https://github.com/Ethanthegrand/CanvasDraw/wiki/ImageData.ImageResolution)
+* [**ImageResolution** : Vector2](https://github.com/Ethanthegrand/CanvasDraw/wiki/ImageData.ImageResolution)
 
 * [**Width** : number](https://github.com/Ethanthegrand/CanvasDraw/wiki/ImageData.Width)
 
