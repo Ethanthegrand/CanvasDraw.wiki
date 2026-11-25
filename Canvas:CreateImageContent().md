@@ -20,9 +20,17 @@ Canvas:CreateImageContent(): Content
 # Code Samples
 
 ```lua
--- Generate image content on the server.
-local ImageContent = Canvas:CreateImageContent()
+local Part = script.Parent -- Our screen part with a Decal
+local CanvasDraw = require(Part:WaitForChild("CanvasDraw"))
 
--- Apply it to a Decal.
-Decal.ColorMapContent = ImageContent
+-- Create a canvas (Parent not needed)
+local Canvas = CanvasDraw.new(nil, Vector2.new(512, 512))
+Canvas.AutoRender = false
+
+-- Draw and render
+Canvas:DrawCircleXY(256, 256, 64, Color3.new(1))
+Canvas:Render()
+
+-- Replicate result to a 'Decal' instance
+Part.Decal.ColorMapContent = Canvas:CreateImageContent()
 ```
