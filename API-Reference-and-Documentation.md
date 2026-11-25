@@ -48,7 +48,7 @@
 * [**GetRGBAFromColourU32** (ColourU32) : number, number, number, number](https://github.com/Ethanthegrand/CanvasDraw/wiki/CanvasDraw.GetColourU32())
 
 ## Canvas
-*The main object for drawing and rendering.*\
+*The main object for drawing and rendering. Stores it's own layer of pixel data in memory.*\
 *This object is constructed from the `CanvasDraw.new()` function.*
 
 > ### ***Properties***
