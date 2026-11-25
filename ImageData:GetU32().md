@@ -1,7 +1,9 @@
 > # ImageData / GetU32
 
 ```lua
-ImageData:GetU32(X: number, Y: number): number
+ImageData:GetU32(
+    X: number, Y: number
+): number
 ```
 
 * Returns the pixel colour at the specified coordinates as a packed 32-bit unsigned integer.
