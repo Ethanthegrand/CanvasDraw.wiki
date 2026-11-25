@@ -3,12 +3,13 @@ Click on any of the functions, properties or methods to view them in more depth
 
 ## Table of Contents:
 ### [CanvasDraw](https://github.com/Ethanthegrand/CanvasDraw/wiki/API-Reference-and-Documentation/#canvasdraw-1)
-* [Functions](https://github.com/Ethanthegrand/CanvasDraw/wiki/API-Reference-and-Documentation/#functions)
 * [Properties](https://github.com/Ethanthegrand/CanvasDraw/wiki/API-Reference-and-Documentation/#properties)
+* [Functions](https://github.com/Ethanthegrand/CanvasDraw/wiki/API-Reference-and-Documentation/#functions)
 
 ### [Canvas](https://github.com/Ethanthegrand/CanvasDraw/wiki/API-Reference-and-Documentation/#canvas-1)
-* [Functions](https://github.com/Ethanthegrand/CanvasDraw/wiki/API-Reference-and-Documentation/#functions-1)
 * [Properties](https://github.com/Ethanthegrand/CanvasDraw/wiki/API-Reference-and-Documentation/#properties-1)
+* [Methods](https://github.com/Ethanthegrand/CanvasDraw/wiki/API-Reference-and-Documentation/#functions-1)
+* [Events](https://github.com/Ethanthegrand/CanvasDraw/wiki/API-Reference-and-Documentation/#events)
 
 > # API List
 
