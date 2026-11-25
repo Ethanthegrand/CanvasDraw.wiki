@@ -1,6 +1,7 @@
 > # Canvas / DrawPixel
 
-### $\color{#d73a49}{\textbf{DEPRECATED}}$
+> [!WARNING]
+> **Deprecated:** This method is deprecated and shouldn't be used for new work. Please use [Canvas:SetRGBA()](https://github.com/Ethanthegrand/CanvasDraw/wiki/Canvas:SetRGBA()) instead.
 
 ```lua
 Canvas:DrawPixel(
@@ -8,7 +9,6 @@ Canvas:DrawPixel(
 ): Vector2?
 ```
 
-* **Deprecated.** Use `Canvas:SetRGBA()` or `Canvas:SetU32()` for new work.
 * Draws a single pixel at the specified canvas position using the supplied colour.
 * The coordinates are rounded up to the nearest integer.
 * Does nothing if the specified position is outside the canvas boundaries.
