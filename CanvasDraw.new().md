@@ -23,23 +23,23 @@ CanvasDraw.new(
    * nil *(none)*
 
 ### Resolution: `Vector2`?
-* How large the canvas resolution will be in pixels.\
-**1024x1024 max (2048x2048 for plugins)**\
-Defaults to `Vector2.new(100, 100)`
+* How large the canvas resolution will be in pixels.
+* **1024x1024 max (2048x2048 for plugins)**
+* Defaults to `Vector2.new(100, 100)`
 
 ### CanvasColour: `Color3`?
-* The default canvas colour.\
-Defaults to the parented frame's background colour *(or white)*
+* The default canvas colour.
+* Defaults to the parented frame's background colour *(or white)*
 
 ### Blur: `boolean`?
-* Determines the pixel sampling mode for the rendered image. If set to true, the canvas will be blurry instead of having sharp pixels.\
-Defaults to `false` *(pixelated)*
+* Determines the pixel sampling mode for the rendered image. If set to true, the canvas will be blurry instead of having sharp pixels.
+* Defaults to `false` *(pixelated)*
 
 # Returns
 
 ### `Canvas`
-* The created canvas object.\
-May also return as `nil` if the editable memory budget has been exceeded
+* The created canvas object.
+* May also return as `nil` if the editable memory budget has been exceeded
 
 # Code Samples
 
