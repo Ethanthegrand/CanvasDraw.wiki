@@ -39,9 +39,8 @@ Canvas:DrawFastImageRect(
 
 # Code Samples
 
+### Simple Spritesheet Animation Player
 ```lua
--- Simple spritesheet animation player.
-
 local RunService = game:GetService("RunService")
 
 local SpriteSheet = CanvasDraw.GetImageData(script["Spritesheet.png"]) -- A 256x32 image. Containing 8 frames of 32×32 segments arranged horizontally
