@@ -41,9 +41,9 @@ Canvas:DrawLine(
 * Accepts values from `CanvasDraw.LineTypes`.
 * Defaults to `CanvasDraw.LineTypes.Circle`.
 * Available values:
-  * `Flat` – Flat line ends.
-  * `Circle` – Rounded line ends.
-  * `Square` – Square line ends.
+  * `Flat` – Line with no end caps.
+  * `Circle` – Line with round end caps.
+  * `Square` – Line with box/square end caps.
 * Boolean values are also accepted for backwards compatibility and are treated as `Circle`.
 
 # Returns
