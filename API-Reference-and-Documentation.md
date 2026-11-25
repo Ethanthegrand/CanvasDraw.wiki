@@ -73,7 +73,7 @@
 
 > ### ***Methods***
 
-* [**SetBuffer** (PixelBuffer, X?, Y? BufferWidth? BufferHeight?) : Canvas](https://github.com/Ethanthegrand/CanvasDraw/wiki/Canvas:SetBuffer())
+* [**SetBuffer** (PixelBuffer, X?, Y? BufferWidth? BufferHeight?)](https://github.com/Ethanthegrand/CanvasDraw/wiki/Canvas:SetBuffer())
 
 > ### ***Events***
 
@@ -98,4 +98,4 @@
 
 > ### ***Methods***
 
-* [**SetBuffer** (PixelBuffer, X?, Y? BufferWidth? BufferHeight?) : Canvas](https://github.com/Ethanthegrand/CanvasDraw/wiki/ImageData:SetBuffer())
+* [**SetBuffer** (PixelBuffer, X?, Y? BufferWidth? BufferHeight?)](https://github.com/Ethanthegrand/CanvasDraw/wiki/ImageData:SetBuffer())
