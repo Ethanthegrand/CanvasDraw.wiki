@@ -1,7 +1,9 @@
 > # ImageData / TintRGB
 
 ```lua
-ImageData:TintRGB(R: number, G: number, B: number, T: number)
+ImageData:TintRGB(
+    R: number, G: number, B: number, T: number
+)
 ```
 
 * Tints every pixel in the image towards the specified colour.
