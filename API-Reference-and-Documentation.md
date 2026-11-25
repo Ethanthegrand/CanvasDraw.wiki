@@ -5,8 +5,8 @@
 ---
 
 > [!NOTE] 
-> **Welcome! This is the full detailed CanvasDraw API overview and documentation.**\
-> **Click on any of the functions, properties or methods to view them in more depth.**\
+> **Welcome! This is the full official CanvasDraw API overview and documentation.**\
+> **Click on any of the functions, properties or methods to view them in more detail.**\
 > *Last updated on 25/11/2026 for CanvasDraw v4.22.0*
 
 ## CanvasDraw
