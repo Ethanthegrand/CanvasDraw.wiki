@@ -1,20 +1,41 @@
 The full detailed CanvasDraw API overview and documentation.
 Click on any of the functions, properties or methods to view them in more depth
 
-# CanvasDraw
-*The main object and library for constructing and managing canvases and image data*\
+## Table of Contents:
+### [CanvasDraw](https://github.com/Ethanthegrand/CanvasDraw/wiki/API-Reference-and-Documentation/#canvasdraw)
+* [Functions](https://github.com/Ethanthegrand/CanvasDraw/wiki/API-Reference-and-Documentation/#functions)
+* [Properties](https://github.com/Ethanthegrand/CanvasDraw/wiki/API-Reference-and-Documentation/#properties)
+
+> # API List
+
+## CanvasDraw
+*The main object and library for constructing canvases and managing image data*\
 *This object is created and initiated from requiring the module `require(CanvasDraw)`*
 
-> ## ***Functions***
+> ### ***Functions***
 
-[CanvasDraw.**new** (Parent?, Resolution?, CanvasColour?, Blur?) : Canvas](https://github.com/Ethanthegrand/CanvasDraw/wiki/CanvasDraw.new())
-* Constructs and returns a new canvas object.
+* [**new** (Parent?, Resolution?, CanvasColour?, Blur?) : Canvas](https://github.com/Ethanthegrand/CanvasDraw/wiki/CanvasDraw.new())
 
-[CanvasDraw.**GetImageData** (SaveObject, SlowLoad?) : ImageData](https://github.com/Ethanthegrand/CanvasDraw/wiki/CanvasDraw.GetImageData())
-* Reads the selected SaveObject's compressed data and returns an ImageData object.
+* [**GetImageData** (SaveObject, SlowLoad?) : ImageData](https://github.com/Ethanthegrand/CanvasDraw/wiki/CanvasDraw.GetImageData())
 
-[CanvasDraw.**GetImageDataFromContent** (ImageContent, MaxWidth?, MaxHeight?) : ImageData](https://github.com/Ethanthegrand/CanvasDraw/wiki/CanvasDraw.GetImageDataFromContent())
-* Loads an image asset from a Content object and returns an ImageData object.
+* [**GetImageDataFromContent** (ImageContent, MaxWidth?, MaxHeight?) : ImageData](https://github.com/Ethanthegrand/CanvasDraw/wiki/CanvasDraw.GetImageDataFromContent())
 
-[CanvasDraw.**GetImageDataFromTextureId** (TextureId, MaxWidth?, MaxHeight?) : ImageData](https://github.com/Ethanthegrand/CanvasDraw/wiki/CanvasDraw.GetImageDataFromTextureId())
-* Loads an image asset from a TextureId and returns an ImageData object.
+* [**GetImageDataFromTextureId** (TextureId, MaxWidth?, MaxHeight?) : ImageData](https://github.com/Ethanthegrand/CanvasDraw/wiki/CanvasDraw.GetImageDataFromTextureId())
+
+* [**CreateBlankImageData** (Width, Height) : ImageData](https://github.com/Ethanthegrand/CanvasDraw/wiki/CanvasDraw.CreateBlankImageData())
+
+* [**CreateSaveObject** (ImageData) : Instance](https://github.com/Ethanthegrand/CanvasDraw/wiki/CanvasDraw.CreateSaveObject()) **[PLUGIN / COMMAND BAR ONLY]**
+
+* [**CompressImageData** (ImageData, CompressionLevel?) : CompressedImageData](https://github.com/Ethanthegrand/CanvasDraw/wiki/CanvasDraw.CompressImageData())
+
+* [**DecompressImageData** (CompressedImageData) : ImageData](https://github.com/Ethanthegrand/CanvasDraw/wiki/CanvasDraw.DecompressImageData())
+
+* [**GetColourU32** (R, G, B, A) : number](https://github.com/Ethanthegrand/CanvasDraw/wiki/CanvasDraw.GetColourU32())
+
+* [**GetColourU32FromColor3** (R, G, B, A) : number](https://github.com/Ethanthegrand/CanvasDraw/wiki/CanvasDraw.GetColourU32FromColor3())
+
+* [**GetRGBAFromColourU32** (ColourU32) : number, number, number, number](https://github.com/Ethanthegrand/CanvasDraw/wiki/CanvasDraw.GetColourU32())
+
+> ### ***Properties***
+
+* [**BlendingModes** (ColourU32) : number, number, number, number](https://github.com/Ethanthegrand/CanvasDraw/wiki/CanvasDraw.GetColourU32())
