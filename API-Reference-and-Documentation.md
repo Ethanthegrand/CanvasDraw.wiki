@@ -82,3 +82,18 @@
 * [**OnRendered** (DeltaTime) : RBXScriptSignal](https://github.com/Ethanthegrand/CanvasDraw/wiki/Canvas.OnRendered)
 
 * [**Updated** (DeltaTime) : RBXScriptSignal](https://github.com/Ethanthegrand/CanvasDraw/wiki/Canvas.Updated) ***`DEPRECATED`***
+
+## ImageData
+*An object which stores raw uncompressed pixel data of an image in memory, which can be used for drawing methods on the canvas.*\
+*This object also contains other useful functionality to read or modify the image when needed.*\
+*This object is constructed from CanvasDraw image get functions, such as `[CanvasDraw.GetImageData()](https://github.com/Ethanthegrand/CanvasDraw/wiki/Canvas.Updated)`.*
+
+> ### ***Properties***
+
+* [**Width** : number](https://github.com/Ethanthegrand/CanvasDraw/wiki/ImageData.Width)
+
+* [**Height** : number](https://github.com/Ethanthegrand/CanvasDraw/wiki/ImageData.Height)
+
+> ### ***Methods***
+
+* [**SetBuffer** (PixelBuffer, X?, Y? BufferWidth? BufferHeight?) : Canvas](https://github.com/Ethanthegrand/CanvasDraw/wiki/ImageData:SetBuffer())
