@@ -10,7 +10,7 @@ Click on any of the functions, properties or methods to view them in more depth
 [CanvasDraw.**new** (Parent?, Resolution?, CanvasColour?, Blur?) : Canvas](https://github.com/Ethanthegrand/CanvasDraw/wiki/CanvasDraw.new())
 * Constructs and returns a new canvas object.
 
-[CanvasDraw.**GetImageData** (SaveObject, SlowLoad?) : ImageData](https://github.com/Ethanthegrand/CanvasDraw/wiki/CanvasDraw.new())
+[CanvasDraw.**GetImageData** (SaveObject, SlowLoad?) : ImageData](https://github.com/Ethanthegrand/CanvasDraw/wiki/CanvasDraw.GetImageData())
 * Reads the selected SaveObject's compressed data and returns an ImageData object.
 
 [CanvasDraw.**GetImageDataFromContent** (ImageContent, MaxWidth?, MaxHeight?) : ImageData](https://github.com/Ethanthegrand/CanvasDraw/wiki/CanvasDraw.GetImageDataFromContent())
