@@ -1,5 +1,13 @@
-The full detailed CanvasDraw API overview and documentation.
-Click on any of the functions, properties or methods to view them in more depth
+> [!WARNING]
+> ### THIS PAGE IS INCOMPLETE AND A WORK-IN-PROGRESS
+> Use the pages search on the right to access what part of the API you're after
+
+---
+
+> [!NOTE] 
+> Welcome! This is the full detailed CanvasDraw API overview and documentation.\
+> Click on any of the functions, properties or methods to view them in more depth.\
+> Last updated on 25/11/2026 for CanvasDraw v4.22.0
 
 ## Table of Contents:
 ### [CanvasDraw](https://github.com/Ethanthegrand/CanvasDraw/wiki/API-Reference-and-Documentation/#canvasdraw-1)
