@@ -1,6 +1,7 @@
 > # Canvas / GetPixel
 
-### $\color{#d73a49}{\textbf{DEPRECATED}}$
+> [!WARNING]
+> **Deprecated:** This method is deprecated and shouldn't be used for new work. Please use [Canvas:GetRGBA()](https://github.com/Ethanthegrand/CanvasDraw/wiki/Canvas:GetRGBA()) instead.
 
 ```lua
 Canvas:GetPixel(Point: Vector2): Color3?
