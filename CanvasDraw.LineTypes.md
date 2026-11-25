@@ -4,7 +4,7 @@
 CanvasDraw.LineTypes: table [READ ONLY]
 ```
 
-* A table containing the available line types used by `Canvas:DrawLine()`.
+* A table containing the available line types used by [`Canvas:DrawLine()`](https://github.com/Ethanthegrand/CanvasDraw/wiki/Canvas:DrawLine()).
 * These values determine the shape of the line endpoints.
 * The default line type is `Circle`.
 
