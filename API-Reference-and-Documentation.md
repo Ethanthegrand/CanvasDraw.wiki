@@ -6,11 +6,15 @@ Click on any of the functions, properties or methods to view them in more depth
 * [Functions](https://github.com/Ethanthegrand/CanvasDraw/wiki/API-Reference-and-Documentation/#functions)
 * [Properties](https://github.com/Ethanthegrand/CanvasDraw/wiki/API-Reference-and-Documentation/#properties)
 
+### [Canvas](https://github.com/Ethanthegrand/CanvasDraw/wiki/API-Reference-and-Documentation/#canvas-1)
+* [Functions](https://github.com/Ethanthegrand/CanvasDraw/wiki/API-Reference-and-Documentation/#functions-1)
+* [Properties](https://github.com/Ethanthegrand/CanvasDraw/wiki/API-Reference-and-Documentation/#properties-1)
+
 > # API List
 
 ## CanvasDraw
-*The main object for constructing canvases and managing image data*\
-*This object is created and initiated from requiring the module `require(CanvasDraw)`*
+*The main object for constructing canvases and managing image data.*\
+*This object is created and initiated from requiring the module `require(CanvasDraw)`.*
 
 > ### ***Properties***
 
@@ -22,6 +26,8 @@ Click on any of the functions, properties or methods to view them in more depth
 
 * [**new** (Parent?, Resolution?, CanvasColour?, Blur?) : Canvas](https://github.com/Ethanthegrand/CanvasDraw/wiki/CanvasDraw.new())
 
+* [**CreateBlankImageData** (Width, Height) : ImageData](https://github.com/Ethanthegrand/CanvasDraw/wiki/CanvasDraw.CreateBlankImageData())
+
 > ### ***Functions***
 
 * [**GetImageData** (SaveObject, SlowLoad?) : ImageData](https://github.com/Ethanthegrand/CanvasDraw/wiki/CanvasDraw.GetImageData())
@@ -29,8 +35,6 @@ Click on any of the functions, properties or methods to view them in more depth
 * [**GetImageDataFromContent** (ImageContent, MaxWidth?, MaxHeight?) : ImageData](https://github.com/Ethanthegrand/CanvasDraw/wiki/CanvasDraw.GetImageDataFromContent())
 
 * [**GetImageDataFromTextureId** (TextureId, MaxWidth?, MaxHeight?) : ImageData](https://github.com/Ethanthegrand/CanvasDraw/wiki/CanvasDraw.GetImageDataFromTextureId())
-
-* [**CreateBlankImageData** (Width, Height) : ImageData](https://github.com/Ethanthegrand/CanvasDraw/wiki/CanvasDraw.CreateBlankImageData())
 
 * [**CreateSaveObject** (ImageData) : Instance](https://github.com/Ethanthegrand/CanvasDraw/wiki/CanvasDraw.CreateSaveObject()) **[PLUGIN / COMMAND BAR ONLY]**
 
@@ -45,12 +49,24 @@ Click on any of the functions, properties or methods to view them in more depth
 * [**GetRGBAFromColourU32** (ColourU32) : number, number, number, number](https://github.com/Ethanthegrand/CanvasDraw/wiki/CanvasDraw.GetColourU32())
 
 ## Canvas
-*The main object for drawing and rendering*\
-*This object is constructed from the `CanvasDraw.new()` function*
+*The main object for drawing and rendering.*\
+*This object is constructed from the `CanvasDraw.new()` function.*
 
 > ### ***Properties***
 
 * [**AutoRender** : boolean](https://github.com/Ethanthegrand/CanvasDraw/wiki/Canvas.AutoRender)
+
+* [**AutoRenderFpsLimit** : number](https://github.com/Ethanthegrand/CanvasDraw/wiki/Canvas.AutoRenderFpsLimit)
+
+* [**AlphaBlendingMode** : number](https://github.com/Ethanthegrand/CanvasDraw/wiki/Canvas.AlphaBlendingMode)
+
+* [**OutputWarnings** : boolean](https://github.com/Ethanthegrand/CanvasDraw/wiki/Canvas.OutputWarnings)
+
+* [**GridTransparency** : number](https://github.com/Ethanthegrand/CanvasDraw/wiki/Canvas.GridTransparency)
+
+* [**Buffer** : buffer](https://github.com/Ethanthegrand/CanvasDraw/wiki/Canvas.Buffer)
+
+* [**EditableImage** : EditableImage](https://github.com/Ethanthegrand/CanvasDraw/wiki/Canvas.EditableImage)
 
 > ### ***Methods***
 
