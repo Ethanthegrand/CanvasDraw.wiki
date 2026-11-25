@@ -9,17 +9,6 @@
 > Click on any of the functions, properties or methods to view them in more depth.\
 > Last updated on 25/11/2026 for CanvasDraw v4.22.0
 
-## Table of Contents:
-### [CanvasDraw](https://github.com/Ethanthegrand/CanvasDraw/wiki/API-Reference-and-Documentation/#canvasdraw-1)
-* [Constructors](https://github.com/Ethanthegrand/CanvasDraw/wiki/API-Reference-and-Documentation/#constructors)
-* [Properties](https://github.com/Ethanthegrand/CanvasDraw/wiki/API-Reference-and-Documentation/#properties)
-* [Functions](https://github.com/Ethanthegrand/CanvasDraw/wiki/API-Reference-and-Documentation/#functions)
-
-### [Canvas](https://github.com/Ethanthegrand/CanvasDraw/wiki/API-Reference-and-Documentation/#canvas-1)
-* [Properties](https://github.com/Ethanthegrand/CanvasDraw/wiki/API-Reference-and-Documentation/#properties-1)
-* [Methods](https://github.com/Ethanthegrand/CanvasDraw/wiki/API-Reference-and-Documentation/#methods)
-* [Events](https://github.com/Ethanthegrand/CanvasDraw/wiki/API-Reference-and-Documentation/#events)
-
 > # API List
 
 ## CanvasDraw
