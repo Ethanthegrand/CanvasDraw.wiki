@@ -11,10 +11,10 @@ Canvas:DrawLine(
 * Supports both standard one-pixel lines and thicker polygon-based lines.
 * When `Thickness` is omitted or less than `1`, a fast Bresenham line algorithm is used.
 * When `Thickness` is `1` or greater, a custom triangle-based method is used to construct the line.
-* The optional `LineType` parameter determines the shape of the line's ends:
-  * `CanvasDraw.LineTypes.Flat` – No ends.
-  * `CanvasDraw.LineTypes.Circle` – Rounded ends.
-  * `CanvasDraw.LineTypes.Square` – Square ends.
+* The optional `LineType` parameter determines the shape of the line and its end caps:
+  * `CanvasDraw.LineTypes.Flat` – Normal line with no end caps.
+  * `CanvasDraw.LineTypes.Circle` – Normal line with round end caps (default).
+  * `CanvasDraw.LineTypes.Square` – A line with box/square ends.
 
 # Parameters
 
