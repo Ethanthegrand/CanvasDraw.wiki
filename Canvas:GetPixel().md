@@ -7,7 +7,6 @@
 Canvas:GetPixel(Point: Vector2): Color3?
 ```
 
-* **Deprecated.** Use `Canvas:GetRGB()` for new work.
 * Returns the `Color3` value of the pixel at the specified canvas position.
 * The coordinates are rounded to the nearest integer.
 * Returns `nil` if the specified position is outside the canvas boundaries.
