@@ -7,14 +7,14 @@ Click on any of the functions, properties or methods to view them in more depth
 
 > ## ***Functions***
 
-### [`CanvasDraw.new(Parent?, Resolution?, CanvasColour?, Blur?) : Canvas`](https://github.com/Ethanthegrand/CanvasDraw/wiki/CanvasDraw.new())
+[CanvasDraw.**new** (Parent?, Resolution?, CanvasColour?, Blur?) : Canvas](https://github.com/Ethanthegrand/CanvasDraw/wiki/CanvasDraw.new())
 * Constructs and returns a new canvas object.
 
-### [`CanvasDraw.GetImageData(SaveObject, SlowLoad?) : ImageData`](https://github.com/Ethanthegrand/CanvasDraw/wiki/CanvasDraw.new())
+[CanvasDraw.**GetImageData** (SaveObject, SlowLoad?) : ImageData](https://github.com/Ethanthegrand/CanvasDraw/wiki/CanvasDraw.new())
 * Reads the selected SaveObject's compressed data and returns an ImageData object.
 
-### [`CanvasDraw.GetImageDataFromContent(ImageContent, MaxWidth?, MaxHeight?) : ImageData`](https://github.com/Ethanthegrand/CanvasDraw/wiki/CanvasDraw.GetImageDataFromContent())
-* Loads an image asset and returns an ImageData object.
+[CanvasDraw.**GetImageDataFromContent** (ImageContent, MaxWidth?, MaxHeight?) : ImageData](https://github.com/Ethanthegrand/CanvasDraw/wiki/CanvasDraw.GetImageDataFromContent())
+* Loads an image asset from a Content object and returns an ImageData object.
 
-### [`CanvasDraw.GetImageDataFromTextureId(TextureId, MaxWidth?, MaxHeight?) : ImageData`](https://github.com/Ethanthegrand/CanvasDraw/wiki/CanvasDraw.GetImageDataFromTextureId())
-* Loads an image asset and returns an ImageData object.
+[CanvasDraw.**GetImageDataFromTextureId** (TextureId, MaxWidth?, MaxHeight?) : ImageData](https://github.com/Ethanthegrand/CanvasDraw/wiki/CanvasDraw.GetImageDataFromTextureId())
+* Loads an image asset from a TextureId and returns an ImageData object.
