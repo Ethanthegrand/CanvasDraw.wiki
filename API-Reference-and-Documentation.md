@@ -19,6 +19,8 @@
 
 * [**Fonts** : table](https://github.com/Ethanthegrand/CanvasDraw/wiki/CanvasDraw.Fonts)
 
+* [**Version** : string](https://github.com/Ethanthegrand/CanvasDraw/wiki/CanvasDraw.Version)
+
 > ### ***Constructors***
 
 * [**new** (Parent?, Resolution?, CanvasColour?, Blur?) : Canvas](https://github.com/Ethanthegrand/CanvasDraw/wiki/CanvasDraw.new())
