@@ -23,25 +23,29 @@ Canvas:DrawDistortedImage(
 # Parameters
 
 ### PointA: `Vector2`
-The top-left corner position of the image on the canvas.
+* The top-left corner position of the image on the canvas.
 
 ### PointB: `Vector2`
-The top-right corner position of the image on the canvas.
+* The top-right corner position of the image on the canvas.
 
 ### PointC: `Vector2`
-The bottom-right corner position of the image on the canvas.
+* The bottom-right corner position of the image on the canvas.
 
 ### PointD: `Vector2`
-The bottom-left corner position of the image on the canvas.
+* The bottom-left corner position of the image on the canvas.
 
 ### ImageData: `ImageData`
-The image to be drawn.
+* The image to be drawn.
 
 ### PerspectiveCorrection: `boolean?`
-Enables automatic perspective correction by calculating depth values from the four corner positions. Defaults to `false`.
+* Enables automatic perspective correction by calculating depth values from the four corner positions. Defaults to `false`.
 
 ### Brightness: `number?`
-The brightness multiplier applied to the image. Defaults to `1`.
+* The brightness multiplier applied to the image. Defaults to `1`.
+
+# Returns
+
+* None.
 
 # Code Samples
 
