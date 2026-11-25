@@ -88,6 +88,10 @@
 
 > ### ***Properties***
 
+* [**ImageBuffer** : buffer](https://github.com/Ethanthegrand/CanvasDraw/wiki/ImageData.ImageBuffer)
+
+* [**ImageResolution** : number](https://github.com/Ethanthegrand/CanvasDraw/wiki/ImageData.ImageResolution)
+
 * [**Width** : number](https://github.com/Ethanthegrand/CanvasDraw/wiki/ImageData.Width)
 
 * [**Height** : number](https://github.com/Ethanthegrand/CanvasDraw/wiki/ImageData.Height)
