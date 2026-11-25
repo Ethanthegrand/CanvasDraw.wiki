@@ -69,6 +69,12 @@ Click on any of the functions, properties or methods to view them in more depth
 
 * [**EditableImage** : EditableImage](https://github.com/Ethanthegrand/CanvasDraw/wiki/Canvas.EditableImage)
 
+* [**CanvasColour** : Color3](https://github.com/Ethanthegrand/CanvasDraw/wiki/Canvas.CanvasColour)
+
+* [**CurrentResX** : number](https://github.com/Ethanthegrand/CanvasDraw/wiki/Canvas.CurrentResX)
+
+* [**CurrentResY** : number](https://github.com/Ethanthegrand/CanvasDraw/wiki/Canvas.CurrentResY)
+
 > ### ***Methods***
 
 * [**SetBuffer** (PixelBuffer, X?, Y? BufferWidth? BufferHeight?) : Canvas](https://github.com/Ethanthegrand/CanvasDraw/wiki/Canvas:SetBuffer())
@@ -76,3 +82,5 @@ Click on any of the functions, properties or methods to view them in more depth
 > ### ***Events***
 
 * [**OnRendered** (DeltaTime) : RBXScriptSignal](https://github.com/Ethanthegrand/CanvasDraw/wiki/Canvas.OnRendered)
+
+* [**Updated** (DeltaTime) : RBXScriptSignal](https://github.com/Ethanthegrand/CanvasDraw/wiki/Canvas.Updated) ***`DEPRECATED`***
