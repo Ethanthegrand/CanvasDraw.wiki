@@ -50,8 +50,8 @@ local CanvasDraw = require(ReplicatedStorage:WaitForChild("CanvasDraw"))
 local Gui = script.Parent
 
 -- Create a canvas with a light blue background
-local Canvas = CanvasDraw.new(Gui.Frame, Vector2.new(320, 240), Color3.new(0.5, 0.5, 1))
+local Canvas = CanvasDraw.new(Gui.Frame, Vector2.new(640, 480), Color3.new(0.5, 0.5, 1))
 
 -- Draw a red circle
-Canvas:DrawCircleXY(260, 120, 10, Color3.new(1, 0, 0))
+Canvas:DrawCircleXY(320, 240, 16, Color3.new(1, 0, 0))
 ```
