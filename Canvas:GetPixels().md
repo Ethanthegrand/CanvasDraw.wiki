@@ -1,6 +1,7 @@
 > # Canvas / GetPixels
 
-### $\color{#d73a49}{\textbf{DEPRECATED}}$
+> [!WARNING]
+> **Deprecated:** This method is deprecated and shouldn't be used for new work.
 
 ```lua
 Canvas:GetPixels(
@@ -8,7 +9,6 @@ Canvas:GetPixels(
 ): {Color3}
 ```
 
-* **Deprecated.** Do not use for new work.
 * Returns an array containing the pixel colours from the canvas.
 * If both `PointA` and `PointB` are provided, only pixels within the specified rectangular region are returned.
 * If neither point is provided, all pixels in the canvas are returned.
