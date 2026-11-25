@@ -12,6 +12,12 @@ Click on any of the functions, properties or methods to view them in more depth
 *The main object for constructing canvases and managing image data*\
 *This object is created and initiated from requiring the module `require(CanvasDraw)`*
 
+> ### ***Properties***
+
+* [**BlendingModes** : table](https://github.com/Ethanthegrand/CanvasDraw/wiki/CanvasDraw.BlendingModes)
+
+* [**Fonts** : table](https://github.com/Ethanthegrand/CanvasDraw/wiki/CanvasDraw.Fonts)
+
 > ### ***Functions***
 
 * [**new** (Parent?, Resolution?, CanvasColour?, Blur?) : Canvas](https://github.com/Ethanthegrand/CanvasDraw/wiki/CanvasDraw.new())
@@ -36,8 +42,18 @@ Click on any of the functions, properties or methods to view them in more depth
 
 * [**GetRGBAFromColourU32** (ColourU32) : number, number, number, number](https://github.com/Ethanthegrand/CanvasDraw/wiki/CanvasDraw.GetColourU32())
 
+## Canvas
+*The main object for drawing and rendering*\
+*This object is constructed from the `CanvasDraw.new()` function*
+
 > ### ***Properties***
 
-* [**BlendingModes** : table](https://github.com/Ethanthegrand/CanvasDraw/wiki/CanvasDraw.BlendingModes)
+* [**AutoRender** : boolean](https://github.com/Ethanthegrand/CanvasDraw/wiki/Canvas.AutoRender)
 
-* [**Fonts** : table](https://github.com/Ethanthegrand/CanvasDraw/wiki/CanvasDraw.Fonts)
+> ### ***Methods***
+
+* [**SetBuffer** (PixelBuffer, X?, Y? BufferWidth? BufferHeight?) : Canvas](https://github.com/Ethanthegrand/CanvasDraw/wiki/Canvas:SetBuffer())
+
+> ### ***Events***
+
+* [**OnRendered** (DeltaTime) : RBXScriptSignal](https://github.com/Ethanthegrand/CanvasDraw/wiki/Canvas.OnRendered)
