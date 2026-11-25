@@ -9,7 +9,6 @@ Canvas:SetClearRGBA(
 * Sets the colour used to clear the canvas when calling `Canvas:Clear()`.
 * The colour is specified using separate red, green, blue, and alpha components.
 * Each component is expected to be in the range `0–1`.
-* The clearing colour is stored internally as a packed 32-bit RGBA value and used to fill the canvas buffer when clearing.
 
 # Parameters
 
