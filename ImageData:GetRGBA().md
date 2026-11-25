@@ -1,7 +1,9 @@
 > # ImageData / GetRGBA
 
 ```lua
-ImageData:GetRGBA(X: number, Y: number): number, number, number, number
+ImageData:GetRGBA(
+    X: number, Y: number
+): number, number, number, number
 ```
 
 * Returns the colour of the pixel at the specified coordinates.
