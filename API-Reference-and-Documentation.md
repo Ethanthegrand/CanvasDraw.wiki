@@ -18,9 +18,11 @@ Click on any of the functions, properties or methods to view them in more depth
 
 * [**Fonts** : table](https://github.com/Ethanthegrand/CanvasDraw/wiki/CanvasDraw.Fonts)
 
-> ### ***Functions***
+> ### ***Constructors***
 
 * [**new** (Parent?, Resolution?, CanvasColour?, Blur?) : Canvas](https://github.com/Ethanthegrand/CanvasDraw/wiki/CanvasDraw.new())
+
+> ### ***Functions***
 
 * [**GetImageData** (SaveObject, SlowLoad?) : ImageData](https://github.com/Ethanthegrand/CanvasDraw/wiki/CanvasDraw.GetImageData())
 
