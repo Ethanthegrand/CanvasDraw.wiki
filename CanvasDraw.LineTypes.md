@@ -4,7 +4,7 @@
 CanvasDraw.LineTypes: table [READ ONLY]
 ```
 
-* A table containing the available line end-cap types used by `Canvas:DrawLine()`.
+* A table containing the available line types used by `Canvas:DrawLine()`.
 * These values determine the shape of the line endpoints.
 * The default line type is `Circle`.
 
