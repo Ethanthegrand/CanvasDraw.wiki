@@ -3,7 +3,9 @@
 ### $\color{#d73a49}{\textbf{DEPRECATED}}$
 
 ```lua
-Canvas:GetPixels(PointA: Vector2?, PointB: Vector2?): {Color3}
+Canvas:GetPixels(
+    PointA: Vector2?, PointB: Vector2?
+): {Color3}
 ```
 
 * **Deprecated.** Do not use for new work.
