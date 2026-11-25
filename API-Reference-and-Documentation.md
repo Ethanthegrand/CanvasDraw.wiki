@@ -5,6 +5,9 @@ Click on any of the functions, properties or methods to view them in more depth
 ### [CanvasDraw](https://github.com/Ethanthegrand/CanvasDraw/wiki/API-Reference-and-Documentation/#canvasdraw-1)
 * [Functions](https://github.com/Ethanthegrand/CanvasDraw/wiki/API-Reference-and-Documentation/#functions)
 * [Properties](https://github.com/Ethanthegrand/CanvasDraw/wiki/API-Reference-and-Documentation/#properties)
+### [Canvas](https://github.com/Ethanthegrand/CanvasDraw/wiki/API-Reference-and-Documentation/#canvas-2)
+* [Methods](https://github.com/Ethanthegrand/CanvasDraw/wiki/API-Reference-and-Documentation/#methods)
+* [Properties](https://github.com/Ethanthegrand/CanvasDraw/wiki/API-Reference-and-Documentation/#properties-1)
 
 > # API List
 
