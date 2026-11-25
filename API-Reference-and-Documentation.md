@@ -9,7 +9,7 @@ Click on any of the functions, properties or methods to view them in more depth
 
 ### [Canvas](https://github.com/Ethanthegrand/CanvasDraw/wiki/API-Reference-and-Documentation/#canvas-1)
 * [Properties](https://github.com/Ethanthegrand/CanvasDraw/wiki/API-Reference-and-Documentation/#properties-1)
-* [Methods](https://github.com/Ethanthegrand/CanvasDraw/wiki/API-Reference-and-Documentation/#functions-1)
+* [Methods](https://github.com/Ethanthegrand/CanvasDraw/wiki/API-Reference-and-Documentation/#methods)
 * [Events](https://github.com/Ethanthegrand/CanvasDraw/wiki/API-Reference-and-Documentation/#events)
 
 > # API List
