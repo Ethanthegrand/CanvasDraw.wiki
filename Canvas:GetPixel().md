@@ -4,7 +4,9 @@
 > **Deprecated:** This method is deprecated and shouldn't be used for new work. Please use [Canvas:GetRGBA()](https://github.com/Ethanthegrand/CanvasDraw/wiki/Canvas:GetRGBA()) instead.
 
 ```lua
-Canvas:GetPixel(Point: Vector2): Color3?
+Canvas:GetPixel(
+    Point: Vector2
+): Color3?
 ```
 
 * Returns the `Color3` value of the pixel at the specified canvas position.
