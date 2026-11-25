@@ -3,6 +3,7 @@ Click on any of the functions, properties or methods to view them in more depth
 
 ## Table of Contents:
 ### [CanvasDraw](https://github.com/Ethanthegrand/CanvasDraw/wiki/API-Reference-and-Documentation/#canvasdraw-1)
+* [Constructors](https://github.com/Ethanthegrand/CanvasDraw/wiki/API-Reference-and-Documentation/#constructors)
 * [Properties](https://github.com/Ethanthegrand/CanvasDraw/wiki/API-Reference-and-Documentation/#properties)
 * [Functions](https://github.com/Ethanthegrand/CanvasDraw/wiki/API-Reference-and-Documentation/#functions)
 
