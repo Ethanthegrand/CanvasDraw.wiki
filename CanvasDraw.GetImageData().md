@@ -8,7 +8,7 @@ CanvasDraw.GetImageData(
 ```
 * Reads the selected SaveObject's compressed image data and converts it into an `ImageData` object.
 * Supports backwards compatibility with older CanvasDraw SaveObjects.
-* OSGL texture modules are also compatible.
+* [OSGL](https://github.com/osgl-rbx/osgl) texture modules are also compatible.
 
 * **NOTE:** If the SaveObject is corrupted or is not a valid image object, this function will warn and return `nil`.
 
@@ -18,7 +18,7 @@ CanvasDraw.GetImageData(
 * The Instance containing the saved image data.
 * Supports the following formats:
   * CanvasDraw SaveObject (any version)
-  * OSGL texture module (`ModuleScript`)
+  * [OSGL](https://github.com/osgl-rbx/osgl) texture module (`ModuleScript`)
 
 ### SlowLoad: `boolean`?
 * Determines whether the image data should be decompressed gradually.
