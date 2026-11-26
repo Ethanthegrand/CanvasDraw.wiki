@@ -125,6 +125,8 @@
 
 * [~~**GetPixel** (Point) : Color3~~](https://github.com/Ethanthegrand/CanvasDraw/wiki/Canvas:GetPixel()) ***`DEPRECATED`***
 
+* [~~**GetPixelXY** (X, Y) : Color3~~](https://github.com/Ethanthegrand/CanvasDraw/wiki/Canvas:GetPixelXY()) ***`DEPRECATED`***
+
 * [~~**GetPixels** (PointA?, PointB?) : {Color3}~~](https://github.com/Ethanthegrand/CanvasDraw/wiki/Canvas:GetPixels()) ***`DEPRECATED`***
 
 * [**GetCirclePoints** (Point, Radius, Fill?) : {vector}](https://github.com/Ethanthegrand/CanvasDraw/wiki/Canvas:GetCirclePoints())
