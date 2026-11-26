@@ -1,9 +1,3 @@
-> [!WARNING]
-> ### THIS PAGE IS INCOMPLETE AND A WORK-IN-PROGRESS
-> Use the pages search on the right to access what part of the API you're after
-
----
-
 > [!NOTE] 
 > **Welcome! This is the full official CanvasDraw API overview and documentation.**\
 > **Click on any of the functions, properties or methods to view them in more detail.**\
