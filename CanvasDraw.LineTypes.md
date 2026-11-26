@@ -19,5 +19,5 @@ CanvasDraw.LineTypes: table [READ ONLY]
 
 ```lua
 -- Draw a line with flat endpoints.
-Canvas:DrawLine(PointA, PointB, Colour, 1, CanvasDraw.LineTypes.Flat)
+Canvas:DrawLine(PointA, PointB, Colour, 6, CanvasDraw.LineTypes.Flat)
 ```
