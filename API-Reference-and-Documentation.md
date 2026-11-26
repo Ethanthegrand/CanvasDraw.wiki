@@ -19,6 +19,8 @@
 
 * [**Fonts** : table](https://github.com/Ethanthegrand/CanvasDraw/wiki/CanvasDraw.Fonts)
 
+* [**LineTypes** : table](https://github.com/Ethanthegrand/CanvasDraw/wiki/CanvasDraw.LineTypes)
+
 * [**Version** : string](https://github.com/Ethanthegrand/CanvasDraw/wiki/CanvasDraw.Version)
 
 > ### ***Constructors***
