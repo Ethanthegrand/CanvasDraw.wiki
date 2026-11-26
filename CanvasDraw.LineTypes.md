@@ -10,12 +10,11 @@ CanvasDraw.LineTypes: table [READ ONLY]
 
 ### Values
 
-| Name | Value |
-|---|---|
-| `Flat` | `0` |
-| `Circle` | `1` |
-| `Square` | `2` |
-
+| Name | Value | Description |
+|---|---:|---|
+| `Flat` | `0` | A line with no end caps. |
+| `Circle` | `1` | Aline with round end caps. |
+| `Square` | `2` | A line with square/box end caps. |
 # Code Samples
 
 ```lua
