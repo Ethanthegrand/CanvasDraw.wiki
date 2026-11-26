@@ -8,17 +8,13 @@ CanvasDraw.LineTypes: table [READ ONLY]
 * These values determine the shape of the line endpoints.
 * The default line type is `Circle`.
 
-# Values
+### Values
 
-### `Flat = 0`
-* A normal line with no end caps.
-
-### `Circle = 1`
-* Uses a line with round ends.
-* This is the default line type.
-
-### `Square = 2`
-* Uses a square-shaped line.
+| Name | Value |
+|---|---|
+| `Flat` | `0` |
+| `Circle` | `1` |
+| `Square` | `2` |
 
 # Code Samples
 
