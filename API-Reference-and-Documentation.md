@@ -3,6 +3,21 @@
 > **Click on any of the functions, properties or methods to view them in more detail.**\
 > *Last updated on 26/11/2026 for CanvasDraw v4.22.0*
 
+## Table of Contents:
+* ### [CanvasDraw](https://github.com/Ethanthegrand/CanvasDraw/wiki/API-Reference-and-Documentation#canvasdraw)
+  * [Properties](https://github.com/Ethanthegrand/CanvasDraw/wiki/API-Reference-and-Documentation#properties)
+  * [Constructors](https://github.com/Ethanthegrand/CanvasDraw/wiki/API-Reference-and-Documentation#constructors)
+  * [Functions](https://github.com/Ethanthegrand/CanvasDraw/wiki/API-Reference-and-Documentation#functions)
+* ### [Canvas](https://github.com/Ethanthegrand/CanvasDraw/wiki/API-Reference-and-Documentation#canvas)
+  * [Properties](https://github.com/Ethanthegrand/CanvasDraw/wiki/API-Reference-and-Documentation#properties-1)
+  * [Drawing Methods](https://github.com/Ethanthegrand/CanvasDraw/wiki/API-Reference-and-Documentation#drawing-methods)
+  * [Fetch Methods](https://github.com/Ethanthegrand/CanvasDraw/wiki/API-Reference-and-Documentation#fetch-methods)
+  * [Other Methods](https://github.com/Ethanthegrand/CanvasDraw/wiki/API-Reference-and-Documentation#other-methods)
+  * [Events](https://github.com/Ethanthegrand/CanvasDraw/wiki/API-Reference-and-Documentation#events)
+* ### [ImageData](https://github.com/Ethanthegrand/CanvasDraw/wiki/API-Reference-and-Documentation#imagedata)
+  * [Properties](https://github.com/Ethanthegrand/CanvasDraw/wiki/API-Reference-and-Documentation#properties-2)
+  * [Methods](https://github.com/Ethanthegrand/CanvasDraw/wiki/API-Reference-and-Documentation#methods)
+
 ## CanvasDraw
 *The main object for constructing canvases and managing image data.*\
 *This object is created and initiated from requiring the module `require(CanvasDraw)`.*
