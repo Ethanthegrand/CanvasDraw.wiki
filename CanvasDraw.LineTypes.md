@@ -1,4 +1,4 @@
-> # CanvasDraw / LineTypes
+> # [CanvasDraw](https://github.com/Ethanthegrand/CanvasDraw/wiki/API-Documentation-%E2%80%90-CanvasDraw) / LineTypes
 
 ```lua
 CanvasDraw.LineTypes: table [READ ONLY]
