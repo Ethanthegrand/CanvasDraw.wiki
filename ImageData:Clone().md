@@ -4,7 +4,7 @@
 ImageData:Clone(): ImageData
 ```
 
-* Creates and returns a new `ImageData` object containing a copy of the original image's pixel data.
+* Creates and returns a new [`ImageData`](https://github.com/Ethanthegrand/CanvasDraw/wiki/API-Documentation-%E2%80%90-ImageData) object containing a copy of the original image's pixel data.
 * The cloned object has its own independent pixel buffer, so modifying either object does not affect the other.
 * The clone retains the original image's resolution.
 
@@ -14,7 +14,7 @@ ImageData:Clone(): ImageData
 
 # Returns
 
-`ImageData`
+[`ImageData`](https://github.com/Ethanthegrand/CanvasDraw/wiki/API-Documentation-%E2%80%90-ImageData)
 * A new `ImageData` object containing a copy of the original image.
 
 # Code Samples
