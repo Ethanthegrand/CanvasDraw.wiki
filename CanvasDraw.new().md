@@ -6,7 +6,7 @@ CanvasDraw.new(
     Parent: Instance?, Resolution: Vector2?, CanvasColour: Color3?, Blur: boolean?
 )
 ```
-* Constructs and returns a [canvas](https://github.com/Ethanthegrand/CanvasDraw/wiki/API-Reference-and-Documentation#canvas) object.
+* Constructs and returns a [canvas](https://github.com/Ethanthegrand/CanvasDraw/wiki/API-Documentation-%E2%80%90-Canvas) object.
 
 * **NOTE:** This function may fail to create and return a canvas object [EditableImage](https://create.roblox.com/docs/reference/engine/classes/EditableImage) memory budget is exceeded
 
@@ -37,7 +37,7 @@ CanvasDraw.new(
 
 # Returns
 
-### `Canvas`
+### [`Canvas`](https://github.com/Ethanthegrand/CanvasDraw/wiki/API-Documentation-%E2%80%90-Canvas)
 * The created canvas object.
 * May also return as `nil` if the editable memory budget has been exceeded
 
