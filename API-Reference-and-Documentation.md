@@ -16,7 +16,7 @@
   * [Properties](https://github.com/Ethanthegrand/CanvasDraw/wiki/API-Documentation-%E2%80%90-Canvas#properties)
   * [Methods](https://github.com/Ethanthegrand/CanvasDraw/wiki/API-Documentation-%E2%80%90-Canvas#drawing-methods)
   * [Events](https://github.com/Ethanthegrand/CanvasDraw/wiki/API-Documentation-%E2%80%90-Canvas#events)
-### [ImageData](https://github.com/Ethanthegrand/CanvasDraw/wiki/API-Documentation-%E2%80%90-ImageData#properties) 
+### [ImageData](https://github.com/Ethanthegrand/CanvasDraw/wiki/API-Documentation-%E2%80%90-ImageData) 
 *An object which stores raw uncompressed pixel data of an image in memory, which can be read or used for drawing methods on the canvas.*\
 *This object also contains other useful functionality to modify the data when needed.*\
 *This object is constructed from CanvasDraw image get functions, such as [`CanvasDraw.GetImageData()`](https://github.com/Ethanthegrand/CanvasDraw/wiki/CanvasDraw.GetImageData()).*
