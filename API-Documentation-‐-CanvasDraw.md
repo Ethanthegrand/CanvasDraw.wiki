@@ -1,4 +1,4 @@
-## CanvasDraw
+# CanvasDraw
 *The main object for constructing canvases and managing image data.*\
 *This object is created and initiated from requiring the module `require(CanvasDraw)`.*
 
