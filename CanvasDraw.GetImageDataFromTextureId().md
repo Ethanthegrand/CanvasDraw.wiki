@@ -6,11 +6,11 @@ CanvasDraw.GetImageDataFromTextureId(
     TextureId: string | number, MaxWidth: number?, MaxHeight: number?
 ) : ImageData?
 ```
-* Loads an image asset using its asset ID and converts it into an `ImageData` object.
+* Loads an image asset using its asset ID and converts it into an [`ImageData`](https://github.com/Ethanthegrand/CanvasDraw/wiki/API-Documentation-%E2%80%90-ImageData) object.
 * Accepts both numeric asset IDs and Roblox asset URI strings.
 * This method uses `AssetService` through `CanvasDraw.GetImageDataFromContent()` and may yield while loading the requested asset.
 
-* **NOTE:** This method may fail to return an `ImageData` object if the user or experience does not own the requested asset, or if `AssetService` encounters an error.
+* **NOTE:** This method may fail to return an [`ImageData`](https://github.com/Ethanthegrand/CanvasDraw/wiki/API-Documentation-%E2%80%90-ImageData) object if the user or experience does not own the requested asset, or if `AssetService` encounters an error.
 * **NOTE:** An error will be thrown if an invalid `TextureId` type is provided.
 
 # Parameters
@@ -33,7 +33,7 @@ CanvasDraw.GetImageDataFromTextureId(
 
 # Returns
 
-### `ImageData?`
+[`ImageData?`](https://github.com/Ethanthegrand/CanvasDraw/wiki/API-Documentation-%E2%80%90-ImageData)
 * The loaded image, returned as an `ImageData` object.
 * Returns `nil` if the image could not be loaded or converted successfully.
 
