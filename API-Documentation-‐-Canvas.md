@@ -1,4 +1,4 @@
-## Canvas
+# Canvas
 *The main object for drawing and rendering. Stores it's own layer of pixel data in memory.*\
 *This object is constructed from the [`CanvasDraw.new()`](https://github.com/Ethanthegrand/CanvasDraw/wiki/CanvasDraw.new()) function.*
 
