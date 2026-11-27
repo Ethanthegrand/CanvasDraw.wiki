@@ -4,7 +4,7 @@
 Canvas:CreateImageDataFromCanvas(PointA: Vector2?, PointB: Vector2?): ImageData
 ```
 
-* Creates and returns a new `ImageData` object containing a copy of the canvas pixels.
+* Creates and returns a new [`ImageData`](https://github.com/Ethanthegrand/CanvasDraw/wiki/API-Documentation-%E2%80%90-ImageData) object containing a copy of the canvas pixels.
 * Can extract either the entire canvas or a rectangular region specified by two points.
 * If no points are provided, the entire canvas is copied.
 * The supplied coordinates are rounded up to the nearest integer.
@@ -21,7 +21,7 @@ Canvas:CreateImageDataFromCanvas(PointA: Vector2?, PointB: Vector2?): ImageData
 
 # Returns
 
-`ImageData`
+[`ImageData`](https://github.com/Ethanthegrand/CanvasDraw/wiki/API-Documentation-%E2%80%90-ImageData)
 * A new `ImageData` object containing the extracted canvas pixels.
 
 # Code Samples
