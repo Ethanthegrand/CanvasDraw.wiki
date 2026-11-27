@@ -1,4 +1,4 @@
-> # CanvasDraw / DecompressImageData
+> # [CanvasDraw](https://github.com/Ethanthegrand/CanvasDraw/wiki/API-Documentation-%E2%80%90-CanvasDraw) / DecompressImageData
 
 
 ```lua
@@ -6,7 +6,7 @@ CanvasDraw.DecompressImageData(
     CompressedImageData: CompressedImageData
 ) : ImageData
 ```
-* Decompresses a `CompressedImageData` object and converts it back into an `ImageData` object.
+* Decompresses a `CompressedImageData` object and converts it back into an [`ImageData`](https://github.com/Ethanthegrand/CanvasDraw/wiki/API-Documentation-%E2%80%90-ImageData) object.
 * Supports both the current Zstandard (Zstd) compression format and older JSON-encoded compression formats for backwards compatibility.
 * Useful for retrieving previously compressed images, such as images stored in Datastores.
 
@@ -19,7 +19,7 @@ CanvasDraw.DecompressImageData(
 
 # Returns
 
-### `ImageData`
+[`ImageData`](https://github.com/Ethanthegrand/CanvasDraw/wiki/API-Documentation-%E2%80%90-ImageData)
 * The decompressed image, returned as an `ImageData` object.
 * Returns `nil` if the compression format version is unsupported.
 
