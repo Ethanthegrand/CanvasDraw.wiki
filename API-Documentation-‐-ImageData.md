@@ -1,4 +1,4 @@
-## ImageData
+# ImageData
 *An object which stores raw uncompressed pixel data of an image in memory, which can be read or used for drawing methods on the canvas.*\
 *This object also contains other useful functionality to modify the data when needed.*\
 *This object is constructed from CanvasDraw image get functions, such as `CanvasDraw.GetImageData()`.*
