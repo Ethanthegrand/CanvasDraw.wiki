@@ -36,4 +36,4 @@
 
 * [**GetColourU32FromColor3** (R, G, B, A) : number](https://github.com/Ethanthegrand/CanvasDraw/wiki/CanvasDraw.GetColourU32FromColor3())
 
-* [**GetRGBAFromColourU32** (ColourU32) : number, number, number, number](https://github.com/Ethanthegrand/CanvasDraw/wiki/CanvasDraw.GetColourU32())
+* [**GetRGBAFromColourU32** (ColourU32) : number, number, number, number](https://github.com/Ethanthegrand/CanvasDraw/wiki/CanvasDraw.GetRGBAFromColourU32())
