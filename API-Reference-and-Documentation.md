@@ -8,7 +8,7 @@
 *The main object for constructing canvases and managing image data.*\
 *This object is created and initiated from requiring the module.*
 ### [Canvas](https://github.com/Ethanthegrand/CanvasDraw/wiki/API-Documentation-%E2%80%90-Canvas) 
-*The main object for drawing and rendering graphics. Stores it's own layer of pixel data in memory.*\
+*The main object used for drawing and rendering graphics. Stores it's own layer of pixel data in memory.*\
 *This object is constructed from the [`CanvasDraw.new()`](https://github.com/Ethanthegrand/CanvasDraw/wiki/CanvasDraw.new()) function.*
 ### [ImageData](https://github.com/Ethanthegrand/CanvasDraw/wiki/API-Documentation-%E2%80%90-ImageData) 
 *An object which stores raw uncompressed pixel data of an image in memory, which can be read or used for drawing methods on the canvas.*\
