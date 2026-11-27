@@ -1,4 +1,4 @@
-> # CanvasDraw / Version
+> # [CanvasDraw](https://github.com/Ethanthegrand/CanvasDraw/wiki/API-Documentation-%E2%80%90-CanvasDraw) / Version
 
 ```lua
 CanvasDraw.Version: string [READ ONLY]
