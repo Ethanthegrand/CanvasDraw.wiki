@@ -1,4 +1,4 @@
-> # CanvasDraw / CreateBlankImageData
+> # [CanvasDraw](https://github.com/Ethanthegrand/CanvasDraw/wiki/API-Documentation-%E2%80%90-CanvasDraw) / CreateBlankImageData
 
 
 ```lua
