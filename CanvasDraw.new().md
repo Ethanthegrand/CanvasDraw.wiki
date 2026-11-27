@@ -37,7 +37,7 @@ CanvasDraw.new(
 
 # Returns
 
-### [`Canvas`](https://github.com/Ethanthegrand/CanvasDraw/wiki/API-Documentation-%E2%80%90-Canvas)
+[`Canvas`](https://github.com/Ethanthegrand/CanvasDraw/wiki/API-Documentation-%E2%80%90-Canvas)
 * The created canvas object.
 * May also return as `nil` if the editable memory budget has been exceeded
 
