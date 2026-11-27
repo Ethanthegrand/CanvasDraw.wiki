@@ -44,6 +44,13 @@ Canvas:SetBuffer(
 # Code Samples
 
 ```lua
+-- Copy the entire contents of another canvas onto this canvas.
+local PixelBuffer = OtherCanvas:GetBuffer()
+
+Canvas:SetBuffer(PixelBuffer)
+```
+
+```lua
 -- Create a buffer for a 64x64 RGBA image.
 local Width, Height = 64, 64
 local PixelBuffer = buffer.create(Width * Height * 4)
@@ -66,11 +73,4 @@ end
 
 -- Place the checkerboard onto the canvas at position (20, 20).
 Canvas:SetBuffer(PixelBuffer, 20, 20, Width, Height)
-```
-
-```lua
--- Copy the entire contents of another canvas onto this canvas.
-local PixelBuffer = OtherCanvas:GetBuffer()
-
-Canvas:SetBuffer(PixelBuffer)
 ```
