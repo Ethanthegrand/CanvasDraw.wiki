@@ -1,4 +1,4 @@
-> # CanvasDraw / Fonts
+> # [CanvasDraw](https://github.com/Ethanthegrand/CanvasDraw/wiki/API-Documentation-%E2%80%90-CanvasDraw) / Fonts
 
 ```lua
 CanvasDraw.Fonts: table
