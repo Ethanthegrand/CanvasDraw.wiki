@@ -65,9 +65,9 @@
 
 * [**CanvasColour** : Color3](https://github.com/Ethanthegrand/CanvasDraw/wiki/Canvas.CanvasColour)
 
-* [**CurrentResX** : number](https://github.com/Ethanthegrand/CanvasDraw/wiki/Canvas.CurrentResX)
+* [**Width** : number](https://github.com/Ethanthegrand/CanvasDraw/wiki/Canvas.Width)
 
-* [**CurrentResY** : number](https://github.com/Ethanthegrand/CanvasDraw/wiki/Canvas.CurrentResY)
+* [**Height** : number](https://github.com/Ethanthegrand/CanvasDraw/wiki/Canvas.Height)
 
 > ### ***Drawing Methods***
 
