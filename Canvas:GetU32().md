@@ -1,4 +1,4 @@
-> # Canvas / GetU32
+> # [Canvas](https://github.com/Ethanthegrand/CanvasDraw/wiki/API-Reference-and-Documentation#canvas) / GetU32
 
 ```lua
 Canvas:GetU32(X: number, Y: number): number
