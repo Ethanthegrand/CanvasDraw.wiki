@@ -1,4 +1,4 @@
-> # Canvas / CurrentResX
+> # [Canvas](https://github.com/Ethanthegrand/CanvasDraw/wiki/API-Reference-and-Documentation#canvas) / CurrentResX
 
 > [!WARNING]
 > **Deprecated:** This property is deprecated and shouldn't be used for new work. Please use [Canvas.Width](https://github.com/Ethanthegrand/CanvasDraw/wiki/Canvas.Width) instead.
