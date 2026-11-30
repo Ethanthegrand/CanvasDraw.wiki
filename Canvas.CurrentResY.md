@@ -1,7 +1,7 @@
 > # Canvas / CurrentResY
 
 > [!WARNING]
-> **Deprecated:** This method is deprecated and shouldn't be used for new work. Please use [Canvas.Height](https://github.com/Ethanthegrand/CanvasDraw/wiki/Canvas.Height) instead.
+> **Deprecated:** This property is deprecated and shouldn't be used for new work. Please use [Canvas.Height](https://github.com/Ethanthegrand/CanvasDraw/wiki/Canvas.Height) instead.
 
 ```lua
 Canvas.CurrentResY: number
