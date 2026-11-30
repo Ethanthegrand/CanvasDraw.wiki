@@ -6,8 +6,8 @@ CanvasDraw.GetImageDataFromContent(
     ImageContent: Content, MaxWidth: number?, MaxHeight: number?
 ) : ImageData?
 ```
-* Loads an image from a Roblox `Content` object and converts it into an [`ImageData`](https://github.com/Ethanthegrand/CanvasDraw/wiki/API-Documentation-%E2%80%90-ImageData) object.
-* Uses `AssetService:CreateEditableImageAsync()` to load the image, then reads its pixel data into an [`ImageData`](https://github.com/Ethanthegrand/CanvasDraw/wiki/API-Documentation-%E2%80%90-ImageData) object.
+* Loads an image from a Roblox `Content` object and converts it into an [`ImageData`](https://github.com/Ethanthegrand/CanvasDraw/wiki/API-Reference-and-Documentation#imagedata) object.
+* Uses `AssetService:CreateEditableImageAsync()` to load the image, then reads its pixel data into an [`ImageData`](https://github.com/Ethanthegrand/CanvasDraw/wiki/API-Reference-and-Documentation#imagedata) object.
 * Optionally rescales the resulting image to fit within the specified maximum dimensions while maintaining its original aspect ratio.
 
 * **NOTE:** This method may yield while loading the image through `AssetService`.
@@ -35,7 +35,7 @@ CanvasDraw.GetImageDataFromContent(
 
 # Returns
 
-[`ImageData?`](https://github.com/Ethanthegrand/CanvasDraw/wiki/API-Documentation-%E2%80%90-ImageData)
+[`ImageData?`](https://github.com/Ethanthegrand/CanvasDraw/wiki/API-Reference-and-Documentation#imagedata)
 * The loaded image, returned as an `ImageData` object.
 * If either a maximum width or height is provided and the original image exceeds either limit, the image will be rescaled to fit within those dimensions while maintaining its aspect ratio.
 * Returns `nil` if the image could not be loaded successfully.
