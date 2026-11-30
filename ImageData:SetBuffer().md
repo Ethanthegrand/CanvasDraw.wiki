@@ -1,4 +1,4 @@
-> # ImageData / SetBuffer
+> # [ImageData](https://github.com/Ethanthegrand/CanvasDraw/wiki/API-Reference-and-Documentation#imagedata) / SetBuffer
 
 ```lua
 ImageData:SetBuffer(
