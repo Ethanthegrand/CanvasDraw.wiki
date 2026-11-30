@@ -4,7 +4,7 @@
 Canvas:SetBufferFromImage(ImageData: ImageData)
 ```
 
-* Copies the pixel data from an `ImageData` object directly onto the canvas.
+* Copies the pixel data from an [`ImageData`](https://github.com/Ethanthegrand/CanvasDraw/wiki/API-Reference-and-Documentation#imagedata) object directly onto the canvas.
 * Provides a significantly faster alternative to `Canvas:DrawImage()` by avoiding per-pixel drawing operations.
 * Does not support positioning, scaling, or other image transformations.
 * The `ImageData` resolution must exactly match the canvas resolution.
@@ -12,7 +12,7 @@ Canvas:SetBufferFromImage(ImageData: ImageData)
 
 # Parameters
 
-### ImageData: `ImageData`
+### ImageData: [`ImageData`](https://github.com/Ethanthegrand/CanvasDraw/wiki/API-Reference-and-Documentation#imagedata)
 * The image data to copy onto the canvas.
 * Its width and height must match the canvas's current resolution.
 
