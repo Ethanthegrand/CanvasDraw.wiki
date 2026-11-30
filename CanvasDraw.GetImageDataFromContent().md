@@ -1,5 +1,5 @@
 
-> # [CanvasDraw](https://github.com/Ethanthegrand/CanvasDraw/wiki/API-Documentation-%E2%80%90-CanvasDraw) / GetImageDataFromContent
+> # [CanvasDraw](https://github.com/Ethanthegrand/CanvasDraw/wiki/API-Reference-and-Documentation#canvasdraw) / GetImageDataFromContent
 
 ```lua
 CanvasDraw.GetImageDataFromContent(
