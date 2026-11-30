@@ -1,4 +1,4 @@
-> # Canvas / Height
+> # [Canvas](https://github.com/Ethanthegrand/CanvasDraw/wiki/API-Reference-and-Documentation#canvas) / Height
 
 ```lua
 Canvas.Height: number
