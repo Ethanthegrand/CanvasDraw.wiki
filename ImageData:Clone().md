@@ -1,4 +1,4 @@
-> # ImageData / Clone
+> # [ImageData](https://github.com/Ethanthegrand/CanvasDraw/wiki/API-Reference-and-Documentation#imagedata) / Clone
 
 ```lua
 ImageData:Clone(): ImageData
