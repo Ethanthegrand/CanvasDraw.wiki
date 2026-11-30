@@ -16,7 +16,7 @@ Canvas:DrawTexturedTriangle(
 )
 ```
 
-* Draws a textured triangle between three points using UV coordinates from the supplied `ImageData`.
+* Draws a textured triangle between three points using UV coordinates from the supplied [`ImageData`](https://github.com/Ethanthegrand/CanvasDraw/wiki/API-Reference-and-Documentation#imagedata).
 * UV coordinates range from `0` to `1` on each axis, where `(0, 0)` represents the top-left corner and `(1, 1)` represents the bottom-right corner of the image.
 * Intended for 3D rendering and 2D textured polygons.
 * Optional `Z` parameters enable perspective-correct texture mapping, reducing the distortion associated with affine texture mapping.
@@ -43,7 +43,7 @@ Canvas:DrawTexturedTriangle(
 ### UV3: `Vector2`
 * The texture coordinates corresponding to `PointC`.
 
-### ImageData: `ImageData`
+### ImageData: [`ImageData`](https://github.com/Ethanthegrand/CanvasDraw/wiki/API-Reference-and-Documentation#imagedata)
 * The image used as the triangle's texture.
 
 ### Z1: `number?`
