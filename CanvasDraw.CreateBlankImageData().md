@@ -6,7 +6,7 @@ CanvasDraw.CreateBlankImageData(
     Width: number, Height: number
 ) : ImageData
 ```
-* Creates and returns a blank [`ImageData`](https://github.com/Ethanthegrand/CanvasDraw/wiki/API-Documentation-%E2%80%90-ImageData) object with the specified dimensions.
+* Creates and returns a blank [`ImageData`](https://github.com/Ethanthegrand/CanvasDraw/wiki/API-Reference-and-Documentation#imagedata) object with the specified dimensions.
 * The generated image is fully white and opaque.
 
 # Parameters
@@ -19,7 +19,7 @@ CanvasDraw.CreateBlankImageData(
 
 # Returns
 
-[`ImageData`](https://github.com/Ethanthegrand/CanvasDraw/wiki/API-Documentation-%E2%80%90-ImageData)
+[`ImageData`](https://github.com/Ethanthegrand/CanvasDraw/wiki/API-Reference-and-Documentation#imagedata)
 * The newly created `ImageData` object.
 * Contains a fully opaque white image with the specified resolution.
 
