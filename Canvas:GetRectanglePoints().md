@@ -1,4 +1,4 @@
-> # Canvas / GetRectanglePoints
+> # [Canvas](https://github.com/Ethanthegrand/CanvasDraw/wiki/API-Reference-and-Documentation#canvas) / GetRectanglePoints
 
 ```lua
 Canvas:GetRectanglePoints(
