@@ -1,4 +1,4 @@
-> # Canvas / Buffer
+> # [Canvas](https://github.com/Ethanthegrand/CanvasDraw/wiki/API-Reference-and-Documentation#canvas) / Buffer
 
 ```lua
 Canvas.Buffer: buffer
