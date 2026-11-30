@@ -1,4 +1,4 @@
-> # ImageData / Destroy
+> # [ImageData](https://github.com/Ethanthegrand/CanvasDraw/wiki/API-Reference-and-Documentation#imagedata) / Destroy
 
 ```lua
 ImageData:Destroy()
