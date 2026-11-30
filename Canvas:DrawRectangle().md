@@ -1,4 +1,4 @@
-> # Canvas / DrawRectangle
+> # [Canvas](https://github.com/Ethanthegrand/CanvasDraw/wiki/API-Reference-and-Documentation#canvas) / DrawRectangle
 
 ```lua
 Canvas:DrawRectangle(
