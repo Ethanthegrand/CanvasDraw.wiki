@@ -1,4 +1,4 @@
-> # Canvas / CanvasColour
+> # [Canvas](https://github.com/Ethanthegrand/CanvasDraw/wiki/API-Reference-and-Documentation#canvas) / CanvasColour
 
 ```lua
 Canvas.CanvasColour: Color3
