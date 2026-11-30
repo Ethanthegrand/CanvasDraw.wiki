@@ -1,4 +1,4 @@
-> # Canvas / DrawImageRect
+> # [Canvas](https://github.com/Ethanthegrand/CanvasDraw/wiki/API-Reference-and-Documentation#canvas) / DrawImageRect
 
 ```lua
 Canvas:DrawImageRect(
