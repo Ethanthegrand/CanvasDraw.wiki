@@ -1,4 +1,4 @@
-> # Canvas / DrawCircle
+> # [Canvas](https://github.com/Ethanthegrand/CanvasDraw/wiki/API-Reference-and-Documentation#canvas) / DrawCircle
 
 ```lua
 Canvas:DrawCircle(
