@@ -1,4 +1,4 @@
-> # Canvas / SetStretchToFit
+> # [Canvas](https://github.com/Ethanthegrand/CanvasDraw/wiki/API-Reference-and-Documentation#canvas) / SetStretchToFit
 
 ```lua
 Canvas:SetStretchToFit(
