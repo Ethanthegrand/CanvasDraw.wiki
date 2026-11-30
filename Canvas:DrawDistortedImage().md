@@ -12,7 +12,7 @@ Canvas:DrawDistortedImage(
 )
 ```
 
-* Draws a textured four-point quad using the supplied `ImageData`.
+* Draws a textured four-point quad using the supplied [`ImageData`](https://github.com/Ethanthegrand/CanvasDraw/wiki/API-Reference-and-Documentation#imagedata).
 * Each point represents a corner of the image, allowing it to be dynamically scaled, rotated, stretched, skewed or warped.
 * Useful for 2D image transformations and simple 3D rendering. Ensure your 4 points are in a clockwise order, otherwise unwanted distortion may occur.
 * Supports transparency, but does not perform alpha blending.
@@ -34,7 +34,7 @@ Canvas:DrawDistortedImage(
 ### PointD: `Vector2`
 * The bottom-left corner position of the image on the canvas.
 
-### ImageData: `ImageData`
+### ImageData: [`ImageData`](https://github.com/Ethanthegrand/CanvasDraw/wiki/API-Reference-and-Documentation#imagedata)
 * The image to be drawn.
 
 ### PerspectiveCorrection: `boolean?`
