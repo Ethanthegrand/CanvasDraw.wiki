@@ -1,4 +1,4 @@
-> # ImageData / Flip
+> # [ImageData](https://github.com/Ethanthegrand/CanvasDraw/wiki/API-Reference-and-Documentation#imagedata) / Flip
 
 ```lua
 ImageData:Flip(
