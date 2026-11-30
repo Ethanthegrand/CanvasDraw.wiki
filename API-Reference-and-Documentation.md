@@ -85,6 +85,8 @@
 
 * [**SetU32** (X, Y, ColourU32)](https://github.com/Ethanthegrand/CanvasDraw/wiki/Canvas:SetU32())
 
+* [**SetPixel** (X, Y, Colour)](https://github.com/Ethanthegrand/CanvasDraw/wiki/Canvas:SetPixel())
+
 * [~~**DrawPixel** (Point, Colour) : Vector2~~](https://github.com/Ethanthegrand/CanvasDraw/wiki/Canvas:DrawPixel()) ***`DEPRECATED`***
 
 * [**DrawLine** (PointA, PointB, Colour, Alpha?, Thickness?, LineType?)](https://github.com/Ethanthegrand/CanvasDraw/wiki/Canvas:DrawLine())
