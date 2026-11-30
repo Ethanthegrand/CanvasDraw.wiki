@@ -1,4 +1,4 @@
-> # Canvas / GetMousePoint
+> # [Canvas](https://github.com/Ethanthegrand/CanvasDraw/wiki/API-Reference-and-Documentation#canvas) / GetMousePoint
 
 ```lua
 Canvas:GetMousePoint(): Vector2?
