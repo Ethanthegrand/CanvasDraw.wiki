@@ -1,4 +1,4 @@
-> # Canvas / Width
+> # [Canvas](https://github.com/Ethanthegrand/CanvasDraw/wiki/API-Reference-and-Documentation#canvas) / Width
 
 ```lua
 Canvas.Width: number
