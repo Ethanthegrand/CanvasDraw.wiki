@@ -1,4 +1,4 @@
-> # ImageData / Width
+> # [ImageData](https://github.com/Ethanthegrand/CanvasDraw/wiki/API-Reference-and-Documentation#imagedata) / Width
 
 ```lua
 ImageData.Width: number [READ ONLY]
