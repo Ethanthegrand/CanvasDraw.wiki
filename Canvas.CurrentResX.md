@@ -1,7 +1,7 @@
 > # Canvas / CurrentResX
 
 > [!WARNING]
-> **Deprecated:** This method is deprecated and shouldn't be used for new work. Please use [Canvas.Width](https://github.com/Ethanthegrand/CanvasDraw/wiki/Canvas.Width) instead.
+> **Deprecated:** This property is deprecated and shouldn't be used for new work. Please use [Canvas.Width](https://github.com/Ethanthegrand/CanvasDraw/wiki/Canvas.Width) instead.
 
 ```lua
 Canvas.CurrentResX: number
