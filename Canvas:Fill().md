@@ -1,4 +1,4 @@
-> # Canvas / Fill
+> # [Canvas](https://github.com/Ethanthegrand/CanvasDraw/wiki/API-Reference-and-Documentation#canvas) / Fill
 
 ```lua
 Canvas:Fill(
