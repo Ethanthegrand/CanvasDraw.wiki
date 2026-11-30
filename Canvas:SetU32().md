@@ -1,4 +1,4 @@
-> # Canvas / SetU32
+> # [Canvas](https://github.com/Ethanthegrand/CanvasDraw/wiki/API-Reference-and-Documentation#canvas) / SetU32
 
 ```lua
 Canvas:SetU32(
