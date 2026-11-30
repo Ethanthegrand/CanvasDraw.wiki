@@ -1,4 +1,4 @@
-> # Canvas / Render
+> # [Canvas](https://github.com/Ethanthegrand/CanvasDraw/wiki/API-Reference-and-Documentation#canvas) / Render
 
 ```lua
 Canvas:Render()
