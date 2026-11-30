@@ -1,4 +1,4 @@
-> # Canvas / AutoRenderFpsLimit
+> # [Canvas](https://github.com/Ethanthegrand/CanvasDraw/wiki/API-Reference-and-Documentation#canvas) / AutoRenderFpsLimit
 
 ```lua
 Canvas.AutoRenderFpsLimit: number
