@@ -1,4 +1,4 @@
-> # Canvas / Updated
+> # [Canvas](https://github.com/Ethanthegrand/CanvasDraw/wiki/API-Reference-and-Documentation#canvas) / Updated
 
 > [!WARNING]
 > **Deprecated:** This method is deprecated and shouldn't be used for new work. Use [`Canvas.OnRendered`](https://github.com/Ethanthegrand/CanvasDraw/wiki/CanvasDraw.OnRendered) instead.
