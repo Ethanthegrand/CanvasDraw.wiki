@@ -1,4 +1,4 @@
-> # Canvas / EditableImage
+> # [Canvas](https://github.com/Ethanthegrand/CanvasDraw/wiki/API-Reference-and-Documentation#canvas) / EditableImage
 
 ```lua
 Canvas.EditableImage: EditableImage
