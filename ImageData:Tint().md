@@ -1,4 +1,4 @@
-> # ImageData / Tint
+> # [ImageData](https://github.com/Ethanthegrand/CanvasDraw/wiki/API-Reference-and-Documentation#imagedata) / Tint
 
 ```lua
 ImageData:Tint(
