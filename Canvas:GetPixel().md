@@ -1,4 +1,4 @@
-> # Canvas / GetPixel
+> # [Canvas](https://github.com/Ethanthegrand/CanvasDraw/wiki/API-Reference-and-Documentation#canvas) / GetPixel
 
 > [!WARNING]
 > **Deprecated:** This method is deprecated and shouldn't be used for new work. Please use [Canvas:GetRGBA()](https://github.com/Ethanthegrand/CanvasDraw/wiki/Canvas:GetRGBA()) instead.
