@@ -1,4 +1,4 @@
-> # Canvas / Destroy
+> # [Canvas](https://github.com/Ethanthegrand/CanvasDraw/wiki/API-Reference-and-Documentation#canvas) / Destroy
 
 ```lua
 Canvas:Destroy()
