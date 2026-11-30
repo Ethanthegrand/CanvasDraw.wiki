@@ -1,4 +1,4 @@
-> # Canvas / SetRGBA
+> # [Canvas](https://github.com/Ethanthegrand/CanvasDraw/wiki/API-Reference-and-Documentation#canvas) / SetRGBA
 
 ```lua
 Canvas:SetRGBA(
