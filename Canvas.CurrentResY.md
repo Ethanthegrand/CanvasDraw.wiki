@@ -1,4 +1,4 @@
-> # Canvas / CurrentResY
+> # Canvas / [CurrentResY](https://github.com/Ethanthegrand/CanvasDraw/wiki/API-Reference-and-Documentation#canvas)
 
 > [!WARNING]
 > **Deprecated:** This property is deprecated and shouldn't be used for new work. Please use [Canvas.Height](https://github.com/Ethanthegrand/CanvasDraw/wiki/Canvas.Height) instead.
