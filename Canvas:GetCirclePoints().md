@@ -1,4 +1,4 @@
-> # Canvas / GetCirclePoints
+> # [Canvas](https://github.com/Ethanthegrand/CanvasDraw/wiki/API-Reference-and-Documentation#canvas) / GetCirclePoints
 
 ```lua
 Canvas:GetCirclePoints(
