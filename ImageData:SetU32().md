@@ -1,4 +1,4 @@
-> # ImageData / SetU32
+> # [ImageData](https://github.com/Ethanthegrand/CanvasDraw/wiki/API-Reference-and-Documentation#imagedata) / SetU32
 
 ```lua
 ImageData:SetU32(
