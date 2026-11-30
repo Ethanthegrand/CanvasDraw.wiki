@@ -1,4 +1,4 @@
-> # [CanvasDraw](https://github.com/Ethanthegrand/CanvasDraw/wiki/API-Documentation-%E2%80%90-CanvasDraw) / GetColourU32FromColor3
+> # [CanvasDraw](https://github.com/Ethanthegrand/CanvasDraw/wiki/API-Reference-and-Documentation#canvasdraw) / GetColourU32FromColor3
 
 ```lua
 CanvasDraw.GetColourU32FromColor3(
