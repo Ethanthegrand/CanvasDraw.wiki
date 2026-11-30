@@ -1,4 +1,4 @@
-> # ImageData / ImageBuffer
+> # [ImageData](https://github.com/Ethanthegrand/CanvasDraw/wiki/API-Reference-and-Documentation#imagedata) / ImageBuffer
 
 ```lua
 ImageData.ImageBuffer: buffer
