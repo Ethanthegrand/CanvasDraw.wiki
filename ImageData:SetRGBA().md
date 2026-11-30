@@ -1,4 +1,4 @@
-> # ImageData / SetRGBA
+> # [ImageData](https://github.com/Ethanthegrand/CanvasDraw/wiki/API-Reference-and-Documentation#imagedata) / SetRGBA
 
 ```lua
 ImageData:SetRGBA(
