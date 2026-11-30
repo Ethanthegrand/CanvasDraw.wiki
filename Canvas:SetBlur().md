@@ -1,4 +1,4 @@
-> # Canvas / SetBlur
+> # [Canvas](https://github.com/Ethanthegrand/CanvasDraw/wiki/API-Reference-and-Documentation#canvas) / SetBlur
 
 ```lua
 Canvas:SetBlur(Enabled: boolean)
