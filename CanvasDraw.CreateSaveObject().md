@@ -6,7 +6,7 @@ CanvasDraw.CreateSaveObject(
     ImageData: ImageData
 ) : Instance
 ```
-* Compresses an [`ImageData`](https://github.com/Ethanthegrand/CanvasDraw/wiki/API-Documentation-%E2%80%90-ImageData) object and creates a physical SaveObject (modified `Folder` instance) containing the compressed image data.
+* Compresses an [`ImageData`](https://github.com/Ethanthegrand/CanvasDraw/wiki/API-Reference-and-Documentation#imagedata) object and creates a physical SaveObject (modified `Folder` instance) containing the compressed image data.
 * The resulting instance can be stored anywhere within your place and loaded back into CanvasDraw using `CanvasDraw.GetImageData()`.
 * Intended primarily for plugin use.
 
