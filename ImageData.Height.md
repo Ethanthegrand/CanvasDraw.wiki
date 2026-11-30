@@ -1,4 +1,4 @@
-> # ImageData / Height
+> # [ImageData](https://github.com/Ethanthegrand/CanvasDraw/wiki/API-Reference-and-Documentation#imagedata) / Height
 
 ```lua
 ImageData.Height: number [READ ONLY]
