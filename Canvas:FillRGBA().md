@@ -1,4 +1,4 @@
-> # Canvas / FillRGBA
+> # [Canvas](https://github.com/Ethanthegrand/CanvasDraw/wiki/API-Reference-and-Documentation#canvas) / FillRGBA
 
 ```lua
 Canvas:FillRGBA(
