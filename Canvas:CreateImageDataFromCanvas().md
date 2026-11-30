@@ -1,4 +1,4 @@
-> # Canvas / CreateImageDataFromCanvas
+> # [Canvas](https://github.com/Ethanthegrand/CanvasDraw/wiki/API-Reference-and-Documentation#canvas) / CreateImageDataFromCanvas
 
 ```lua
 Canvas:CreateImageDataFromCanvas(PointA: Vector2?, PointB: Vector2?): ImageData
