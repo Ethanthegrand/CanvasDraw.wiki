@@ -1,4 +1,4 @@
-> # Canvas / OnRendered
+> # [Canvas](https://github.com/Ethanthegrand/CanvasDraw/wiki/API-Reference-and-Documentation#canvas) / OnRendered
 
 ```lua
 Canvas.OnRendered(DeltaTime: number)
