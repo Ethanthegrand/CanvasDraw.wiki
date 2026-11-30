@@ -6,13 +6,13 @@ CanvasDraw.CompressImageData(
     ImageData: ImageData, CompressionLevel: number?
 ) : CompressedImageData
 ```
-* Compresses an [`ImageData`](https://github.com/Ethanthegrand/CanvasDraw/wiki/API-Documentation-%E2%80%90-ImageData) object using Zstandard (Zstd) compression and returns a much smaller `CompressedImageData` object.
+* Compresses an [`ImageData`](https://github.com/Ethanthegrand/CanvasDraw/wiki/API-Reference-and-Documentation#imagedata) object using Zstandard (Zstd) compression and returns a much smaller `CompressedImageData` object.
 * The resulting object contains the compressed pixel data, original image dimensions, and compression settings.
 * Particularly useful for storing image data in Roblox DataStores, as ImageData is not compatible with DataStores on its own. This also reduces the amount of data that needs to be stored or transferred.
 
 # Parameters
 
-### ImageData: [`ImageData`](https://github.com/Ethanthegrand/CanvasDraw/wiki/API-Documentation-%E2%80%90-ImageData)
+### ImageData: [`ImageData`](https://github.com/Ethanthegrand/CanvasDraw/wiki/API-Reference-and-Documentation#imagedata)
 * The `ImageData` object to compress.
 
 ### CompressionLevel: `number`?
