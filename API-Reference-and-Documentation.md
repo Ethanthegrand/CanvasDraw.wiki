@@ -89,7 +89,7 @@
 
 * [**DrawLine** (PointA, PointB, Colour, Alpha?, Thickness?, LineType?)](https://github.com/Ethanthegrand/CanvasDraw/wiki/Canvas:DrawLine())
 
-* [**DrawCircle** (Point, Radius, Colour, Alpha?, Fill?)](https://github.com/Ethanthegrand/CanvasDraw/wiki/Canvas:DrawLine())
+* [**DrawCircle** (Point, Radius, Colour, Alpha?, Fill?)](https://github.com/Ethanthegrand/CanvasDraw/wiki/Canvas:DrawCircle())
 
 * [**DrawRectangle** (PointA, PointB, Colour, Alpha?, Fill?)](https://github.com/Ethanthegrand/CanvasDraw/wiki/Canvas:DrawRectangle())
 
