@@ -1,4 +1,4 @@
-> # Canvas / FloodFill
+> # [Canvas](https://github.com/Ethanthegrand/CanvasDraw/wiki/API-Reference-and-Documentation#canvas) / FloodFill
 
 ```lua
 Canvas:FloodFill(
