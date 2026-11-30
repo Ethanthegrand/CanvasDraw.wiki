@@ -1,4 +1,4 @@
-> # Canvas / Resize
+> # [Canvas](https://github.com/Ethanthegrand/CanvasDraw/wiki/API-Reference-and-Documentation#canvas) / Resize
 
 ```lua
 Canvas:Resize(NewResolution: Vector2)
