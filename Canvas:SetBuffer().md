@@ -1,4 +1,4 @@
-> # Canvas / SetBuffer
+> # [Canvas](https://github.com/Ethanthegrand/CanvasDraw/wiki/API-Reference-and-Documentation#canvas) / SetBuffer
 
 ```lua
 Canvas:SetBuffer(
