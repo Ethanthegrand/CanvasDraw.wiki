@@ -1,4 +1,4 @@
-> # Canvas / AutoRender
+> # [Canvas](https://github.com/Ethanthegrand/CanvasDraw/wiki/API-Reference-and-Documentation#canvas) / AutoRender
 
 ```lua
 Canvas.AutoRender: boolean
