@@ -1,6 +1,6 @@
 > [!NOTE] 
 > **Welcome! This is the full official CanvasDraw API overview and documentation.**\
-> **Click on any of the classes below to view them in more detail.**\
+> **Click on any of the properties, functions, methods or events below to view them in more detail.**\
 > *Last updated on 26/11/2026 for CanvasDraw v4.22.0*
 
 # CanvasDraw
