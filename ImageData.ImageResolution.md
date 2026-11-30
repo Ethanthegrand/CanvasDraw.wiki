@@ -1,4 +1,4 @@
-> # ImageData / ImageResolution
+> # [ImageData](https://github.com/Ethanthegrand/CanvasDraw/wiki/API-Reference-and-Documentation#imagedata) / ImageResolution
 
 ```lua
 ImageData.ImageResolution: Vector2 [READ ONLY]
