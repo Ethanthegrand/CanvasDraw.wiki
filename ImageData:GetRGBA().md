@@ -1,4 +1,4 @@
-> # ImageData / GetRGBA
+> # [ImageData](https://github.com/Ethanthegrand/CanvasDraw/wiki/API-Reference-and-Documentation#imagedata) / GetRGBA
 
 ```lua
 ImageData:GetRGBA(
