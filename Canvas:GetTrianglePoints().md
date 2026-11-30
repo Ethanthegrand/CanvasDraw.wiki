@@ -1,4 +1,4 @@
-> # Canvas / GetTrianglePoints
+> # [Canvas](https://github.com/Ethanthegrand/CanvasDraw/wiki/API-Reference-and-Documentation#canvas) / GetTrianglePoints
 
 ```lua
 Canvas:GetTrianglePoints(
