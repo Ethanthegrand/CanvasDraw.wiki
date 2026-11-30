@@ -22,7 +22,7 @@ Canvas:DrawRotatedImage(
 
 # Parameters
 
-### ImageData: `ImageData`
+### ImageData: [`ImageData`](https://github.com/Ethanthegrand/CanvasDraw/wiki/API-Reference-and-Documentation#imagedata)
 * The image data to draw onto the canvas.
 
 ### Angle: `number`
