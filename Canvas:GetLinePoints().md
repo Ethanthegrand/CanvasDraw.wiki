@@ -1,4 +1,4 @@
-> # Canvas / GetLinePoints
+> # [Canvas](https://github.com/Ethanthegrand/CanvasDraw/wiki/API-Reference-and-Documentation#canvas) / GetLinePoints
 
 ```lua
 Canvas:GetLinePoints(
