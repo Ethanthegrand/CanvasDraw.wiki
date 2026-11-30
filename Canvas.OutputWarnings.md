@@ -1,4 +1,4 @@
-> # Canvas / OutputWarnings
+> # [Canvas](https://github.com/Ethanthegrand/CanvasDraw/wiki/API-Reference-and-Documentation#canvas) / OutputWarnings
 
 ```lua
 Canvas.OutputWarnings: boolean
