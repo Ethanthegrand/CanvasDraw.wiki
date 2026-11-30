@@ -1,4 +1,4 @@
-> # Canvas / DrawTexturedTriangle
+> # [Canvas](https://github.com/Ethanthegrand/CanvasDraw/wiki/API-Reference-and-Documentation#canvas) / DrawTexturedTriangle
 
 ```lua
 Canvas:DrawTexturedTriangle(
