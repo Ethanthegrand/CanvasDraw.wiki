@@ -1,4 +1,4 @@
-> # Canvas / DrawImage
+> # [Canvas](https://github.com/Ethanthegrand/CanvasDraw/wiki/API-Reference-and-Documentation#canvas) / DrawImage
 
 ```lua
 Canvas:DrawImage(
