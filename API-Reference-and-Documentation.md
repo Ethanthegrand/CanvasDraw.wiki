@@ -155,7 +155,7 @@
 
 * [**Render** ()](https://github.com/Ethanthegrand/CanvasDraw/wiki/Canvas:Render())
 
-* [**Destroy** ()](https://github.com/Ethanthegrand/CanvasDraw/wiki/Canvas:Render())
+* [**Destroy** ()](https://github.com/Ethanthegrand/CanvasDraw/wiki/Canvas:Destroy())
 
 > ### ***Events***
 
