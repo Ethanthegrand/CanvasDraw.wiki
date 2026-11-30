@@ -1,4 +1,4 @@
-> # ImageData / CreateImageContent
+> # [ImageData](https://github.com/Ethanthegrand/CanvasDraw/wiki/API-Reference-and-Documentation#imagedata) / CreateImageContent
 
 ```lua
 ImageData:CreateImageContent(): Content [YIELDS]
