@@ -9,7 +9,7 @@ Canvas:DrawFastImageRect(
 )
 ```
 
-* Draws a rectangular portion of an `ImageData` object directly onto the canvas.
+* Draws a rectangular portion of an [`ImageData`](https://github.com/Ethanthegrand/CanvasDraw/wiki/API-Reference-and-Documentation#imagedata) object directly onto the canvas.
 * Provides a significantly faster and simpler alternative to `Canvas:DrawImageRect()`.
 * Intended for efficiently drawing cropped images and individual sprites from spritesheets.
 * `RectOffset` specifies the top-left position of the region to copy from the source image, while `RectSize` specifies its width and height.
@@ -21,7 +21,7 @@ Canvas:DrawFastImageRect(
 
 # Parameters
 
-### ImageData: `ImageData`
+### ImageData: [`ImageData`](https://github.com/Ethanthegrand/CanvasDraw/wiki/API-Reference-and-Documentation#imagedata)
 * The source image containing the region to draw.
 
 ### Point: `Vector2`
