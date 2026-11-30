@@ -9,7 +9,7 @@ Canvas:DrawImage(
 )
 ```
 
-* Draws an `ImageData` object onto the canvas at the specified position.
+* Draws an [`ImageData`](https://github.com/Ethanthegrand/CanvasDraw/wiki/API-Reference-and-Documentation#imagedata) object onto the canvas at the specified position.
 * Supports optional horizontal and vertical scaling through the `Scale` parameter.
 * The image is automatically clipped when it extends beyond the canvas boundaries.
 * Set `TransparencyBlending` to `true` to process the image's alpha channel when drawing.
@@ -21,7 +21,7 @@ Canvas:DrawImage(
 
 # Parameters
 
-### ImageData: `ImageData`
+### ImageData: [`ImageData`](https://github.com/Ethanthegrand/CanvasDraw/wiki/API-Reference-and-Documentation#imagedata)
 * The ImageData to draw onto the canvas.
 
 ### Point: `Vector2`?
