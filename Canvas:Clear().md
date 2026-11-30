@@ -1,4 +1,4 @@
-> # Canvas / Clear
+> # [Canvas](https://github.com/Ethanthegrand/CanvasDraw/wiki/API-Reference-and-Documentation#canvas) / Clear
 
 ```lua
 Canvas:Clear()
