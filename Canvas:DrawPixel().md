@@ -1,4 +1,4 @@
-> # Canvas / DrawPixel
+> # [Canvas](https://github.com/Ethanthegrand/CanvasDraw/wiki/API-Reference-and-Documentation#canvas) / DrawPixel
 
 > [!WARNING]
 > **Deprecated:** This method is deprecated and shouldn't be used for new work. Please use [Canvas:SetRGBA()](https://github.com/Ethanthegrand/CanvasDraw/wiki/Canvas:SetRGBA()) instead.
