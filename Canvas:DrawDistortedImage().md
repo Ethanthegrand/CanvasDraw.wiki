@@ -1,4 +1,4 @@
-> # Canvas / DrawDistortedImage
+> # [Canvas](https://github.com/Ethanthegrand/CanvasDraw/wiki/API-Reference-and-Documentation#canvas) / DrawDistortedImage
 
 ```lua
 Canvas:DrawDistortedImage(
