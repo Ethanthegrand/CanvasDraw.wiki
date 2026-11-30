@@ -2,8 +2,7 @@
 
 ```lua
 Canvas:SetRGBA(
-    X: number, Y: number,
-    R: number, G: number, B: number, A: number
+    X: number, Y: number, R: number, G: number, B: number, A: number
 )
 ```
 * Sets the RGBA colour of an individual pixel on the canvas.
