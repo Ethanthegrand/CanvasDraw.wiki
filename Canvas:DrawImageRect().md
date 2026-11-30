@@ -12,7 +12,7 @@ Canvas:DrawImageRect(
 )
 ```
 
-* Draws a cropped portion of an `ImageData` object onto the canvas.
+* Draws a cropped portion of an [`ImageData`](https://github.com/Ethanthegrand/CanvasDraw/wiki/API-Reference-and-Documentation#imagedata) object onto the canvas.
 * Intended for cropping images and drawing individual sprites from spritesheets.
 * `RectOffset` specifies the top-left position of the region to sample from the source image, while `RectSize` specifies the dimensions of that region.
 * Both `RectOffset` and `RectSize` are measured in pixels relative to the original image.
@@ -24,7 +24,7 @@ Canvas:DrawImageRect(
 
 # Parameters
 
-### ImageData: `ImageData`
+### ImageData: [`ImageData`](https://github.com/Ethanthegrand/CanvasDraw/wiki/API-Reference-and-Documentation#imagedata)
 * The source image containing the region to draw.
 
 ### Point: `Vector2`
