@@ -1,4 +1,4 @@
-> # Canvas / GetPixels
+> # [Canvas](https://github.com/Ethanthegrand/CanvasDraw/wiki/API-Reference-and-Documentation#canvas) / GetPixels
 
 > [!WARNING]
 > **Deprecated:** This method is deprecated and shouldn't be used for new work.
