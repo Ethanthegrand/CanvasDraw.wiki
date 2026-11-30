@@ -1,4 +1,4 @@
-> # Canvas / GetRGBA
+> # [Canvas](https://github.com/Ethanthegrand/CanvasDraw/wiki/API-Reference-and-Documentation#canvas) / GetRGBA
 
 ```lua
 Canvas:GetRGBA(
